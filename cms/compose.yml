@@ -37,7 +37,7 @@ services:
   directus:
     networks:
       - pekkis
-    image: directus/directus:12.5.1@sha256:ef6fc027605ea659a972356e0c35fd7f88b02118b0b3a322dafbec3cc709fdab
+    image: directus/directus:12.7.0@sha256:f197911d949a37d882f781b0381955b851c86625435014cd67bdaf3eabcff2a7
     restart: unless-stopped
     # Caddy proxies to it; Docker bypasses ufw, so bind to localhost only.
     ports:
