@@ -2,7 +2,7 @@ services:
   directus_database:
     # Pinned by version and digest: upgrades happen when we decide (Dependabot proposes them).
     # Plain Postgres: nothing in the CMS uses PostGIS.
-    image: postgres:18.6-alpine3.24@sha256:898c60cb390d1085bc97bdd6a1ae968757421df394b071848b52b1c09c89d6a5
+    image: postgres:19.0-alpine3.24@sha256:aa5f1dbf672ed8bedc75f350272ce9614808adb0891aeed17ddcc7178b210cb4
     restart: unless-stopped
     networks:
       - pekkis
